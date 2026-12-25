@@ -1,6 +1,6 @@
 <div align="center">
 
-# Rajat Sharma
+# Rajat Srivastava
 
 ### **Building the Agentic Infrastructure Stack**
 *Identity, Memory, Execution Tracing & Hardware Runtimes for Autonomous AI Agents*
